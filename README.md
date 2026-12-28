@@ -4,6 +4,8 @@ Own taskbars for Windows 11 with a start menu and load readings (English and Ger
 
 [Download the installer](https://github.com/Beast-Panik/StartFox/releases/latest)
 
+![StartFox](images/bar.gif)
+
 ![Split bar with the classic start menu](images/desktop.png)
 
 **Up to four bars, at any edge.** You choose which part is in which bar, and every bar has its own readings.
