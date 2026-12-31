@@ -1,6 +1,6 @@
 # StartFox
 
-Own taskbars for Windows 11 with a start menu and load readings (English and German). By [kiez.dev](https://kiez.dev).
+Own taskbars for Windows 11 with a start menu and load readings (English and German). By [kiezfuchs.de](https://kiezfuchs.de).
 
 [Download the installer](https://github.com/Beast-Panik/StartFox/releases/latest)
 
