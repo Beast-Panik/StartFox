@@ -33,3 +33,7 @@ Own taskbars for Windows 11 with a start menu and load readings (English and Ger
 ![Menu of the start button, closed and with the Windows tools open](images/button-menu.png)
 
 The pictures show sample data.
+
+## License
+
+Freeware, all rights reserved. StartFox is free to use.
